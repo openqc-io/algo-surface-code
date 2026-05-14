@@ -1,0 +1,40 @@
+{
+  "slug": "surface-code",
+  "name": "Surface Code",
+  "version": "1.0.0",
+  "author": "openqc-team",
+  "license": "Apache-2.0",
+  "description": "The rotated surface code on a 3x3 grid (distance 3). Uses 9 data qubits and 8 syndrome ancillas with nearest-neighbor connectivity. The dominant QEC code for superconducting hardware.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
+  "industries": [
+    "foundational"
+  ],
+  "techniques": [
+    "qec"
+  ],
+  "difficulty": "advanced",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 9,
+  "tags": [
+    "error-correction",
+    "surface-code",
+    "qec",
+    "topological",
+    "intermediate"
+  ],
+  "metadata": {
+    "complexity_classical": "O(d^3) MWPM decoding",
+    "complexity_quantum": "O(d^2) physical qubits per logical qubit",
+    "year_introduced": 1997,
+    "references": [
+      "https://arxiv.org/abs/quant-ph/9707021"
+    ]
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "experimental"
+}
